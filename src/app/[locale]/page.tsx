@@ -192,7 +192,7 @@ export default async function HomePage(props: HomePageProps) {
                   "name": "Unbabel",
                   "url": "https://unbabel.com",
                   "sameAs": "https://unbabel.com",
-                  "description": "Freelance Editor with 1.6M+ words translated across 8,000+ Arabic-English tasks since 2020"
+                  "description": "Freelance Editor with 1.7M+ words translated across 8,300+ Arabic-English tasks since 2020"
                 }
               ],
               "alumniOf": {

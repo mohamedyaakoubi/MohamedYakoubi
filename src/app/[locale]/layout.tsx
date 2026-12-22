@@ -41,9 +41,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   }
   
   const descriptions = {
-    en: 'Mohamed Yaakoubi: AI Language Technology Specialist at DATAmundi, Wirestock, DeepL, RWS (Meta AI), Uber, and UbiAi. Expert in AI quality assurance, Arabic-English machine translation post-editing, LLM evaluation (Llama 4), AI annotation, localization coordination, and multilingual content creation. 5+ years experience with 1.6M+ words translated.',
-    fr: 'Mohamed Yaakoubi : Spécialiste en technologie linguistique IA chez DATAmundi, Wirestock, DeepL, RWS (Meta AI), Uber et UbiAi. Expert en assurance qualité IA, post-édition de traduction automatique arabe-anglais, évaluation de LLM (Llama 4), annotation IA et coordination de localisation. Plus de 1,6M de mots traduits.',
-    ar: 'محمد يعقوبي: متخصص تكنولوجيا اللغة بالذكاء الاصطناعي في DATAmundi و Wirestock و DeepL و RWS (Meta AI) و Uber و UbiAi. خبير في ضمان جودة الذكاء الاصطناعي، مراجعة الترجمة الآلية عربي-إنجليزي، تقييم نماذج اللغة الكبيرة (Llama 4)، التعليق التوضيحي للذكاء الاصطناعي وتنسيق التوطين. أكثر من 1.6 مليون كلمة مترجمة.'
+    en: 'Mohamed Yaakoubi: AI Language Technology Specialist at DATAmundi, Wirestock, DeepL, RWS (Meta AI), Uber, and UbiAi. Expert in AI quality assurance, Arabic-English machine translation post-editing, LLM evaluation (Llama 4), AI annotation, localization coordination, and multilingual content creation. 5+ years experience with 1.7M+ words translated.',
+    fr: 'Mohamed Yaakoubi : Spécialiste en technologie linguistique IA chez DATAmundi, Wirestock, DeepL, RWS (Meta AI), Uber et UbiAi. Expert en assurance qualité IA, post-édition de traduction automatique arabe-anglais, évaluation de LLM (Llama 4), annotation IA et coordination de localisation. Plus de 1,7M de mots traduits.',
+    ar: 'محمد يعقوبي: متخصص تكنولوجيا اللغة بالذكاء الاصطناعي في DATAmundi و Wirestock و DeepL و RWS (Meta AI) و Uber و UbiAi. خبير في ضمان جودة الذكاء الاصطناعي، مراجعة الترجمة الآلية عربي-إنجليزي، تقييم نماذج اللغة الكبيرة (Llama 4)، التعليق التوضيحي للذكاء الاصطناعي وتنسيق التوطين. أكثر من 1.7 مليون كلمة مترجمة.'
   }
 
   return {

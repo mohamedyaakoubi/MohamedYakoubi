@@ -670,7 +670,7 @@ export default {
           "pi_desc_4": "Contribuer à la sécurité et à la fiabilité du réseau Pi tout en acquérant une expérience précieuse en matière de conformité réglementaire et de processus de vérification d'identité",
           
           // Unbabel - 7 descriptions
-          "unbabel_desc_1": "Traduction et post-édition de 1,6M+ mots sur 8 000+ tâches arabe↔anglais",
+          "unbabel_desc_1": "Traduction et post-édition de 1,7M+ mots sur 8 300+ tâches arabe↔anglais",
           "unbabel_desc_2": "Révision et édition des traductions pour précision, clarté et style en arabe-anglais et anglais-arabe",
           "unbabel_desc_3": "Assurance de l'intégrité linguistique et de l'adéquation culturelle dans les traductions assistées par IA",
           "unbabel_desc_4": "Fourniture de retours pour améliorer la qualité et cohérence des traductions",

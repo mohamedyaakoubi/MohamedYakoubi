@@ -43,7 +43,7 @@ innovation and personal growth. I am dedicated to leveraging my technical and pr
 collaborative environments, I aim to contribute effectively and grow alongside motivated
 teams.
 MOHAMED YAAKOUBI
-Translated and post-edited 1.6M+ words across 8,000+ Arabic↔English tasks.
+Translated and post-edited 1.7M+ words across 8,300+ Arabic↔English tasks.
 Ensured linguistic integrity and cultural appropriateness in AI-assisted translations.
 Provided feedback to improve translation quality and consistency.
 Conducted quality checks to maintain high translation standards.

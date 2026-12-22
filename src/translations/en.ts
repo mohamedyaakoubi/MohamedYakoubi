@@ -600,7 +600,7 @@ projects: {
       "ted_desc_7": "Receive recognition for my contributions and commitment",
   
       // Unbabel - 7 descriptions
-      "unbabel_desc_1": "Translate and post-edit 1.6M+ words across 8,000+ Arabic↔English tasks",
+      "unbabel_desc_1": "Translate and post-edit 1.7M+ words across 8,300+ Arabic↔English tasks",
       "unbabel_desc_2": "Review and edit translations for accuracy, clarity, and style in both Arabic to English and English to Arabic",
       "unbabel_desc_3": "Ensure translations maintain quality standards and linguistic integrity",
       "unbabel_desc_4": "Ensure linguistic integrity and cultural appropriateness in AI-assisted translations",
